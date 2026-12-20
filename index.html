@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native dialog with keyboard focus restoration</title>
+<style>
+*{box-sizing:border-box}
+body{margin:6vh auto;padding:0 6%;max-width:1080px;font:18px/1.6 system-ui;color:#172e35;background:#f8f6f1}
+button,input,select{padding:.75em 1em;font:inherit;border:1px solid #678;border-radius:.5em}
+button{color:white;background:#174e43;cursor:pointer}
+:focus-visible{outline:3px solid #ac440a;outline-offset:4px}
+dialog{border:0;border-radius:1rem;padding:2rem}dialog::backdrop{background:#001e2388}</style></head>
+<body><main><h1>Booking options</h1><button id="open" aria-controls="details">Review booking</button>
+<dialog id="details" aria-labelledby="heading"><h2 id="heading">Studio session</h2><p>Tuesday · 09:00</p>
+<form method="dialog"><button autofocus>Close</button></form></dialog></main>
+<script src="demo.js"></script></body></html>
